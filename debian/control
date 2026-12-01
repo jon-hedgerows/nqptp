@@ -2,7 +2,7 @@ Source: nqptp
 Section: sound
 Maintainer: Chris Boot <bootc@debian.org>
 Build-Depends:
- debhelper-compat (= 14),
+ debhelper-compat (= 13),
  dh-sequence-single-binary,
  pkgconf,
 Standards-Version: 4.7.4

@@ -1,0 +1,16 @@
+Description: Add Documentation links to nqptp.service
+Forwarded: not-needed
+Author: Chris Boot <bootc@debian.org>
+Last-Update: 2026-05-07
+
+--- a/nqptp.service.in
++++ b/nqptp.service.in
+@@ -3,6 +3,8 @@
+ Wants=network-online.target
+ After=network.target network-online.target
+ Before=shairport-sync.service
++Documentation=man:nqptp(8)
++Documentation=file:/usr/share/doc/nqptp/README.md.gz
+ 
+ [Service]
+ ExecStart=@prefix@/bin/nqptp

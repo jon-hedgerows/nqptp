@@ -1,0 +1,5 @@
+Version: 5
+
+Source: https://github.com/mikebrady/nqptp/tags
+Matching-Pattern: .*/nqptp/archive/refs/tags/(\d[\d.]+)\.tar\.gz
+Filename-Mangle: s/.+\/(\d[\d.]+)\.tar\.gz/@PACKAGE@-$1.tar.gz/

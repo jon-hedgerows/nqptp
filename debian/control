@@ -1,0 +1,29 @@
+Source: nqptp
+Section: sound
+Maintainer: Chris Boot <bootc@debian.org>
+Build-Depends:
+ debhelper-compat (= 14),
+ dh-sequence-single-binary,
+ pkgconf,
+Standards-Version: 4.7.4
+Homepage: https://github.com/mikebrady/nqptp
+Vcs-Git: https://salsa.debian.org/debian/nqptp.git
+Vcs-Browser: https://salsa.debian.org/debian/nqptp
+
+Package: nqptp
+Architecture: linux-any
+Multi-Arch: foreign
+Provides:
+ nqptp-smi (= ${nqptp:smi}),
+Conflicts:
+ linuxptp,
+Breaks:
+ shairport-sync (<< 5.6~),
+Enhances:
+ shairport-sync,
+Description: Not Quite PTP
+ PTP-based timing daemon for Apple AirPlay 2.
+ .
+ nqptp is a daemon that monitors timing data from PTP clocks. It is designed
+ exclusively as a companion daemon to shairport-sync, which uses it to obtain
+ the accurate timing information required for AirPlay 2 audio playback.
